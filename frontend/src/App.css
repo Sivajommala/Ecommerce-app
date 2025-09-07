@@ -1,0 +1,80 @@
+.app-container {
+  padding: 20px;
+}
+
+.modal-content {
+  border-radius: 10px;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  transition: transform 0.2s;
+}
+
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.btn-danger:hover {
+  background-color: #c82333;
+}
+
+.text-danger {
+  color: #dc3545;
+}
+
+/* Add to Cart button animation */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.btn-add-to-cart {
+  transition: all 0.2s ease;
+}
+
+.btn-add-to-cart.animate {
+  animation: pulse 0.3s ease-in-out;
+}
+
+/* Added to Cart message animation */
+@keyframes fadeInOut {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+.added-message {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #28a745;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  animation: fadeInOut 2s ease-in-out forwards;
+  z-index: 10;
+}
